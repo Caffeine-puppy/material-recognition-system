@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HalconOCRApp", "HalconOCRApp\HalconOCRApp.csproj", "{75198C79-E229-481D-A16E-5E9348DA4A23}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HalconSmartControlDemo", "HalconSmartControlDemo\HalconSmartControlDemo.csproj", "{7091DEE6-B52E-4290-BDB8-117768CEDC58}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{75198C79-E229-481D-A16E-5E9348DA4A23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75198C79-E229-481D-A16E-5E9348DA4A23}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75198C79-E229-481D-A16E-5E9348DA4A23}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75198C79-E229-481D-A16E-5E9348DA4A23}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7091DEE6-B52E-4290-BDB8-117768CEDC58}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7091DEE6-B52E-4290-BDB8-117768CEDC58}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7091DEE6-B52E-4290-BDB8-117768CEDC58}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7091DEE6-B52E-4290-BDB8-117768CEDC58}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {935A6448-617A-4C8F-A82F-4C7242F479DB}
+	EndGlobalSection
+EndGlobal
